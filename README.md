@@ -60,5 +60,9 @@ I am a B.Tech Computer Science student passionate about Data Analytics and Visua
 
 ---
 
+## 📂 Additional Files
+- 📊 Presentation: Bakery_PPT.pptx
+- 🧾 Report: Bakery_Report.pdf
+
 ## 🚀 Conclusion
 This portfolio demonstrates my ability to work on end-to-end data analytics projects, from data preprocessing to visualization and business insights.
